@@ -16,4 +16,4 @@ This repo contains:
 
 ## Start the VM
 ```powershell
-vagrant up
+vagrant up phpmysql-vm
